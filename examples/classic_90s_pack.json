@@ -1,0 +1,64 @@
+{
+  "bricks": [
+    {
+      "id": "core_tactics",
+      "category": "genre_core",
+      "name": "Пошаговая тактика с очками действий (AP)",
+      "description": "Игрок распределяет ограниченные AP между движением, стрельбой и укрытиями.",
+      "complexity_cost": 3,
+      "tags": ["turn_based", "grid", "resource_ap"],
+      "conflicts_with": [],
+      "synergizes_with": ["destructible", "fog_of_war"]
+    },
+    {
+      "id": "core_arena",
+      "category": "genre_core",
+      "name": "Арена-шутер с рокет-джампами",
+      "description": "Высокая скорость, контроль таймингов спавна брони и вертикальная мобильность.",
+      "complexity_cost": 2,
+      "tags": ["realtime", "fast_paced", "vertical"],
+      "conflicts_with": ["turn_based"],
+      "synergizes_with": ["low_gravity"]
+    },
+    {
+      "id": "env_destruct",
+      "category": "environment",
+      "name": "Полная разрушаемость воксельного окружения",
+      "description": "Любую стену или пол можно пробить взрывом, меняя линии прострела.",
+      "complexity_cost": 3,
+      "tags": ["destructible", "vertical"],
+      "conflicts_with": [],
+      "synergizes_with": ["resource_ap"]
+    },
+    {
+      "id": "env_low_grav",
+      "category": "environment",
+      "name": "Низкая гравитация и инерция",
+      "description": "Прыжки и отдача оружия отбрасывают персонажей через всю карту.",
+      "complexity_cost": 2,
+      "tags": ["low_gravity", "vertical"],
+      "conflicts_with": ["grid"],
+      "synergizes_with": []
+    },
+    {
+      "id": "twist_time_debt",
+      "category": "twist",
+      "name": "Кредит времени",
+      "description": "Можно сделать лишнее действие сейчас, но следующий ход пропустится.",
+      "complexity_cost": 2,
+      "tags": ["turn_based", "risk_reward"],
+      "conflicts_with": ["realtime"],
+      "synergizes_with": ["resource_ap"]
+    },
+    {
+      "id": "twist_shrinking",
+      "category": "twist",
+      "name": "Схлопывающаяся зона",
+      "description": "Края арены исчезают каждые 30 секунд или 3 хода.",
+      "complexity_cost": 1,
+      "tags": ["urgency"],
+      "conflicts_with": [],
+      "synergizes_with": ["destructible", "fast_paced"]
+    }
+  ]
+}
