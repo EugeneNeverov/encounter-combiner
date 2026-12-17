@@ -1,0 +1,44 @@
+﻿{
+  "bricks": [
+    {
+      "id": "mob_one_tap_runner",
+      "category": "genre_core",
+      "name": "One-tap свайп/тап забег",
+      "description": "Короткий раунд на 60-90 секунд с мгновенным рестартом.",
+      "complexity_cost": 1,
+      "tags": ["fast", "one_hand"],
+      "conflicts_with": [],
+      "synergizes_with": ["combo", "timer"]
+    },
+    {
+      "id": "mob_merge_puzzle",
+      "category": "genre_core",
+      "name": "Быстрый merge на поле 4x4",
+      "description": "Объединение одинаковых тайлов за ограниченное число ходов.",
+      "complexity_cost": 2,
+      "tags": ["puzzle", "one_hand"],
+      "conflicts_with": [],
+      "synergizes_with": ["combo", "streak"]
+    },
+    {
+      "id": "mob_twist_fever",
+      "category": "twist",
+      "name": "Fever-множитель за серию",
+      "description": "5 безошибочных действий подряд включают x3 очки на 10 секунд.",
+      "complexity_cost": 2,
+      "tags": ["combo", "streak"],
+      "conflicts_with": [],
+      "synergizes_with": ["fast", "puzzle"]
+    },
+    {
+      "id": "mob_twist_sprint",
+      "category": "twist",
+      "name": "Блиц-таймер 60 сек",
+      "description": "Жёсткий лимит времени, продлеваемый бонусами на уровне.",
+      "complexity_cost": 1,
+      "tags": ["timer", "fast"],
+      "conflicts_with": [],
+      "synergizes_with": ["combo", "one_hand"]
+    }
+  ]
+}

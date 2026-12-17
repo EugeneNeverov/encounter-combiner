@@ -1,0 +1,64 @@
+﻿{
+  "bricks": [
+    {
+      "id": "rl_room_arena",
+      "category": "genre_core",
+      "name": "Закрытая волновая арена",
+      "description": "Выходы запечатаны до зачистки 3 волн врагов с растущей агрессией.",
+      "complexity_cost": 2,
+      "tags": ["combat", "arena", "realtime"],
+      "conflicts_with": ["stealth"],
+      "synergizes_with": ["hazard", "risk_reward"]
+    },
+    {
+      "id": "rl_room_heist",
+      "category": "genre_core",
+      "name": "Тихий взлом сокровищницы",
+      "description": "Нужно вынести реликвию мимо патрулей и не поднять тревогу.",
+      "complexity_cost": 3,
+      "tags": ["stealth", "loot"],
+      "conflicts_with": ["arena"],
+      "synergizes_with": ["darkness", "timer"]
+    },
+    {
+      "id": "rl_env_acid",
+      "category": "environment",
+      "name": "Затопляемые кислотой плиты",
+      "description": "Часть пола периодически становится опасной и меняет безопасные маршруты.",
+      "complexity_cost": 2,
+      "tags": ["hazard", "mobility"],
+      "conflicts_with": [],
+      "synergizes_with": ["arena", "knockback"]
+    },
+    {
+      "id": "rl_env_dark",
+      "category": "environment",
+      "name": "Динамическая темнота",
+      "description": "Видно только в узком конусе фонаря или рядом с факелами.",
+      "complexity_cost": 2,
+      "tags": ["darkness", "tension"],
+      "conflicts_with": [],
+      "synergizes_with": ["stealth", "loot"]
+    },
+    {
+      "id": "rl_twist_greed",
+      "category": "twist",
+      "name": "Проклятие жадности",
+      "description": "Каждая подобранная монета усиливает урон игрока, но ускоряет врагов.",
+      "complexity_cost": 2,
+      "tags": ["risk_reward", "loot"],
+      "conflicts_with": [],
+      "synergizes_with": ["arena", "timer"]
+    },
+    {
+      "id": "rl_twist_timer",
+      "category": "twist",
+      "name": "Обрушение через 45 секунд",
+      "description": "После открытия комнаты запускается таймер до обвала потолка.",
+      "complexity_cost": 1,
+      "tags": ["timer", "urgency"],
+      "conflicts_with": [],
+      "synergizes_with": ["stealth", "risk_reward"]
+    }
+  ]
+}
