@@ -1,13 +1,13 @@
-﻿# encounter-combiner (v0.2.0)
+# encounter-combiner (v0.2.0)
 
 Zero-dependency **Procedural Mechanic & Encounter Combiner** with **Web/Mobile session presets** and export/integration templates for **Unreal, Godot, and Unity**.
 
 ## Features
-- **Web & Mobile Presets (--mobile-web-preset mobile|web):** Tighter complexity budgets and short-session metadata (ecommended_session_sec) plus TypeScript helper (integrations/web_mobile_challenge_picker.ts).
+- **Web & Mobile Presets (--mobile-web-preset mobile|web):** Tighter complexity budgets and short-session metadata (`recommended_session_sec`) plus TypeScript helper (integrations/web_mobile_challenge_picker.ts).
 - **Engine Payloads & Starter Loaders (--engine godot|unity|unreal):** Structured encounter payloads plus starter files for Godot (godot_encounter_loader.gd), Unity (unity_encounter_config.cs), and Unreal (unreal_encounter_spec.h).
 - **Ready-to-Use JSON Packs (examples/):**
   - classic_90s_pack.json — classic 90s/2000s mechanics mashups.
-  - oguelike_pack.json — arena, stealth, hazard, and curse modifiers for roguelike rooms.
+  - `roguelike_pack.json` — arena, stealth, hazard, and curse modifiers for roguelike rooms.
   - mobile_hypercasual_pack.json — bite-sized loops tuned for 60–90s mobile/web sessions.
 
 ## Quickstart
