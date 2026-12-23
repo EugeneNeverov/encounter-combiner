@@ -9,6 +9,7 @@ Zero-dependency **Procedural Mechanic & Encounter Combiner** with **Web/Mobile s
   - classic_90s_pack.json — classic 90s/2000s mechanics mashups.
   - `roguelike_pack.json` — arena, stealth, hazard, and curse modifiers for roguelike rooms.
   - mobile_hypercasual_pack.json — bite-sized loops tuned for 60–90s mobile/web sessions.
+  - `ru/`: the same three packs in Russian.
 
 ## Quickstart
 
@@ -27,6 +28,10 @@ encounter-combiner examples/roguelike_pack.json --engine godot --seed 12
 # Mobile hypercasual quick-session preset
 encounter-combiner examples/mobile_hypercasual_pack.json --mobile-web-preset mobile --seed 7
 ```
+
+## Author
+
+Built by [Yevgeniy Neverov](https://yevgeniyneverov.com/?utm_source=github&utm_medium=readme&utm_campaign=encounter-combiner), a fractional CPO and former co-founder and CPO of RedPad Games who helps product and game teams decide what to build next. Say hello on [LinkedIn](https://www.linkedin.com/in/yevgeniyvneverov/).
 
 ## License
 MIT
