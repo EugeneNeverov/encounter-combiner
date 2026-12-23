@@ -3,8 +3,8 @@
     {
       "id": "mob_one_tap_runner",
       "category": "genre_core",
-      "name": "One-tap свайп/тап забег",
-      "description": "Короткий раунд на 60-90 секунд с мгновенным рестартом.",
+      "name": "One-tap swipe/tap runner",
+      "description": "A short 60-90 second round with an instant restart.",
       "complexity_cost": 1,
       "tags": ["fast", "one_hand"],
       "conflicts_with": [],
@@ -13,8 +13,8 @@
     {
       "id": "mob_merge_puzzle",
       "category": "genre_core",
-      "name": "Быстрый merge на поле 4x4",
-      "description": "Объединение одинаковых тайлов за ограниченное число ходов.",
+      "name": "Quick merge on a 4x4 board",
+      "description": "Combine matching tiles in a limited number of moves.",
       "complexity_cost": 2,
       "tags": ["puzzle", "one_hand"],
       "conflicts_with": [],
@@ -23,8 +23,8 @@
     {
       "id": "mob_twist_fever",
       "category": "twist",
-      "name": "Fever-множитель за серию",
-      "description": "5 безошибочных действий подряд включают x3 очки на 10 секунд.",
+      "name": "Fever multiplier for a streak",
+      "description": "5 flawless actions in a row turn on x3 points for 10 seconds.",
       "complexity_cost": 2,
       "tags": ["combo", "streak"],
       "conflicts_with": [],
@@ -33,8 +33,8 @@
     {
       "id": "mob_twist_sprint",
       "category": "twist",
-      "name": "Блиц-таймер 60 сек",
-      "description": "Жёсткий лимит времени, продлеваемый бонусами на уровне.",
+      "name": "60-second blitz timer",
+      "description": "A hard time limit that bonuses in the level can extend.",
       "complexity_cost": 1,
       "tags": ["timer", "fast"],
       "conflicts_with": [],

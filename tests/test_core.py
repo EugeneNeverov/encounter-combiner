@@ -1,8 +1,10 @@
 import unittest
+from pathlib import Path
 from encounter_combiner import (
     MechanicBrick,
     MechanicCombiner,
     build_web_mobile_session_preset,
+    load_catalog_json,
     to_engine_encounter_payload,
 )
 
@@ -38,6 +40,21 @@ class TestMechanicCombiner(unittest.TestCase):
         self.assertEqual(godot_payload["engine"], "godot")
         self.assertEqual(unity_payload["engine"], "unity")
         self.assertEqual(unreal_payload["engine"], "unreal")
+
+    def test_bundled_packs_match_their_russian_versions(self):
+        examples = Path(__file__).resolve().parent.parent / "examples"
+        packs = sorted(examples.glob("*.json"))
+        self.assertEqual([p.name for p in packs], sorted(p.name for p in (examples / "ru").glob("*.json")))
+        for pack in packs:
+            english = load_catalog_json(str(pack))
+            russian = load_catalog_json(str(examples / "ru" / pack.name))
+            for en, ru in zip(english, russian, strict=True):
+                self.assertTrue((en.name + en.description).isascii(), en.id)
+                en_rules, ru_rules = en.to_dict(), ru.to_dict()
+                for text_field in ("name", "description"):
+                    en_rules.pop(text_field)
+                    ru_rules.pop(text_field)
+                self.assertEqual(en_rules, ru_rules)
 
 
 if __name__ == "__main__":
