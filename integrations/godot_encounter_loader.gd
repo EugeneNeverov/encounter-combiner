@@ -45,14 +45,17 @@ static func has_tag(encounter: Dictionary, tag: String) -> bool:
 static func _normalize(raw: Dictionary) -> Dictionary:
 	var modifiers: Array[Dictionary] = []
 	for modifier: Dictionary in raw["modifiers"]:
-		modifiers.append(
-			{
-				"id": str(modifier.get("id", "")),
-				"category": str(modifier.get("category", "")),
-				"name": str(modifier.get("name", "")),
-				"cost": int(modifier.get("cost", 0)),
-				"tags": PackedStringArray(modifier.get("tags", [])),
-			}
+		(
+			modifiers
+			. append(
+				{
+					"id": str(modifier.get("id", "")),
+					"category": str(modifier.get("category", "")),
+					"name": str(modifier.get("name", "")),
+					"cost": int(modifier.get("cost", 0)),
+					"tags": PackedStringArray(modifier.get("tags", [])),
+				}
+			)
 		)
 	return {
 		"seed": int(raw.get("seed", 0)),
