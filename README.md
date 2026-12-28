@@ -28,5 +28,9 @@ encounter-combiner examples/roguelike_pack.json --engine godot --seed 12
 encounter-combiner examples/mobile_hypercasual_pack.json --mobile-web-preset mobile --seed 7
 ```
 
+## Support
+
+If encounter-combiner is useful to you, you can support my work on [Ko-fi](https://ko-fi.com/yevgeniy).
+
 ## License
 MIT
